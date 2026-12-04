@@ -1,7 +1,7 @@
 # afu
 afu02702 release
 
-afu02701/ is a unpacked folder, 
+afu02702/is a unpacked folder, 
 afu-resource is a compressed file of it. 
 
 1. read "first-readme.x' first 
