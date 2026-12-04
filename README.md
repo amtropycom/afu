@@ -1,5 +1,5 @@
 # afu
-afu02701 release
+afu02702 release
 
 afu02701/ is a unpacked folder, 
 afu-resource is a compressed file of it. 
